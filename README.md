@@ -2,13 +2,12 @@
 
 Windows 桌面视频下载工具与 Chrome / Edge 插件，共用 50 类平台目录；桌面另提供视频号专用解析入口。支持原三平台专用解析、更多站点通用提取器和浏览器媒体读取；实际范围见[平台说明](docs/platform-support.md)。
 
-## 下载 v0.2.17 / 插件 v0.1.17
+## 下载 v0.2.26 / 插件 v0.1.17
 
-- [Windows x64 安装版](https://github.com/xiaogouyo/snowdown/releases/download/v0.2.17/SnowDown_0.2.17_x64-setup.exe)
-- [Windows x64 免安装版](https://github.com/xiaogouyo/snowdown/releases/download/v0.2.17/SnowDown_0.2.17_Windows_x64_portable.zip)
+- [Windows x64 安装版](https://github.com/xiaogouyo/snowdown/releases/download/v0.2.26/SnowDown_0.2.26_x64-setup.exe)
 - [Chrome 商店安装](https://chromewebstore.google.com/detail/snowdown/npedaeojbodmkfiaicobfdakidgafdim)
 - [独立浏览器插件 v0.1.17](https://github.com/xiaogouyo/snowdown/releases/download/extension-v0.1.17/SnowDown_BrowserExtension_0.1.17.zip)
-- [发布说明与校验记录](https://github.com/xiaogouyo/snowdown/releases/tag/v0.2.17)
+- [发布说明与校验记录](https://github.com/xiaogouyo/snowdown/releases/tag/v0.2.26)
 
 桌面 v0.2.17 接入 Chrome 商店安装与桌面联动，兼容原 ZIP 插件；商店版由浏览器自动更新。视频号分享链接解析和下载：在设置 → 平台账号 → 视频号中打开腾讯元宝官方页面，由用户完成登录并保存解析会话，再粘贴视频号链接解析。会话仅在本机加密保存，与其他平台独立；详情见[隐私政策](PRIVACY.md)。
 
@@ -19,6 +18,8 @@ Windows 桌面视频下载工具与 Chrome / Edge 插件，共用 50 类平台�
 首次安装默认勾选开机自启动，可取消；偏好设置可随时开关，升级保留原选择。登录、任务、设置和下载内容继续沿用。
 
 需要 Windows 10/11 x64 和 WebView2；免安装版请完整解压并保留 resources 目录。附件提供 SHA256。
+
+历史版本的发布附件已清理，版本号、Git 标签及更新说明见[完整版本索引](docs/releases/README.md)。当前桌面安装包与独立插件仍可下载。
 
 ## 简约模式
 

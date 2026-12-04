@@ -1,0 +1,1468 @@
+{
+  "archivedOn": "2026-12-04",
+  "repository": "xiaogouyo/snowdown",
+  "currentDesktop": "v0.2.26",
+  "currentExtension": "extension-v0.1.17",
+  "releases": [
+    {
+      "tag": "v0.2.26",
+      "title": "SnowDown v0.2.26 · 抖音免登录解析修复",
+      "publishedAt": "2026-11-17T10:12:15Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.26",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.26",
+      "downloadsRetained": true,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:b9c9741480249d79cad51f5b714a585cbf6043faf33a8160e68a05571cfb5b37"
+        },
+        {
+          "name": "SnowDown_0.2.26_x64-setup.exe",
+          "size": 109180416,
+          "digest": "sha256:b764e8e283e7568c2125e1720c6f62e5f853b553bbd44b7d69ca4865c0ca8938"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.25",
+      "title": "SnowDown v0.2.25 · 默认启动模式",
+      "publishedAt": "2026-11-12T12:07:36Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.25",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.25",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:1c369a17af19d6b0f3c70b07d6e6b0c7b09ee2c0de5a446b6b51e53eccc69451"
+        },
+        {
+          "name": "SnowDown_0.2.25_x64-setup.exe",
+          "size": 109191168,
+          "digest": "sha256:63a8542f3b469bf394ab248b3103ae87eeec656c8f3a934f538b74fc39e7e4bb"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.24",
+      "title": "SnowDown v0.2.24 · 链接平台识别动效",
+      "publishedAt": "2026-11-12T11:39:09Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.24",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.24",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:b2c937e8ae192d8cef55fd78a86b09ad874511e99f8e9b02c108d4ec7fabcf52"
+        },
+        {
+          "name": "SnowDown_0.2.24_x64-setup.exe",
+          "size": 109234176,
+          "digest": "sha256:ff86a351aa572dbe6fa27b6c3e617575e705c27057b3e6e1c84b002663391f2e"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.23",
+      "title": "SnowDown v0.2.23 · Windows 通知品牌修复",
+      "publishedAt": "2026-11-12T10:41:28Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.23",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.23",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:9d9d2a21ad258ab88ff938e59b485b043d9eadba044f9e2f4c1c82593e64640b"
+        },
+        {
+          "name": "SnowDown_0.2.23_x64-setup.exe",
+          "size": 109185536,
+          "digest": "sha256:2d43d8b44f2e96d729210ca7324615be0040dc704803559d000b048920706b6c"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.22",
+      "title": "SnowDown v0.2.22 · 桌面端免登录解析改进",
+      "publishedAt": "2026-11-12T10:11:21Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.22",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.22",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:3de2189f5b19598b1b3e56e407dcb3ded8ab05a380a0d7b373ae8dac0a41e708"
+        },
+        {
+          "name": "SnowDown_0.2.22_x64-setup.exe",
+          "size": 109177344,
+          "digest": "sha256:cb1ff36a23f5d5eb62965f41f5b207736119e707ea5cc61fe946fde223c1fa31"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.21",
+      "title": "SnowDown v0.2.21 · 灵动岛动画与实时预览",
+      "publishedAt": "2026-11-11T03:04:21Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.21",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.21",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:3b8e8120a29d3e6298506e239ab06e9bdce8a72f69975b13c0b62d9b706ace5f"
+        },
+        {
+          "name": "SnowDown_0.2.21_x64-setup.exe",
+          "size": 109174784,
+          "digest": "sha256:a534bf466128b29232fa43a19ffa04347bfdfea98a918fa13d88c4b1243ebec8"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.20",
+      "title": "SnowDown v0.2.20 · 灵动岛显示修复",
+      "publishedAt": "2026-11-11T02:06:19Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.20",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.20",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:c5b1ba9c4fa50861ec045b92f4b06c3fdb04cfecccc73aaf3ac8520ea354e94a"
+        },
+        {
+          "name": "SnowDown_0.2.20_x64-setup.exe",
+          "size": 109192704,
+          "digest": "sha256:d8079566aafb0c9cd046b4c3b8f24bdea5772366ec87faaa5b5857a2441daf5f"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.19",
+      "title": "SnowDown v0.2.19 · 灵动岛",
+      "publishedAt": "2026-11-10T07:31:35Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.19",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.19",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:b5e180573aa82ca79130a620794b71a2c344c76338b3fb7f72bc4a08166c38fe"
+        },
+        {
+          "name": "SnowDown_0.2.19_x64-setup.exe",
+          "size": 109168640,
+          "digest": "sha256:6b5a7e208a1606cdbfdda6b8900e80dac0cb2c36d9f4ff3894282052be19a9bd"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.18",
+      "title": "SnowDown v0.2.18 · 灵动岛",
+      "publishedAt": "2026-11-10T06:24:53Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.18",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.18",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 97,
+          "digest": "sha256:8dfaf00378f5cbca77c7b3c2cd2634747b7e3e62d89a75617216104f520df0f3"
+        },
+        {
+          "name": "SnowDown_0.2.18_x64-setup.exe",
+          "size": 109171200,
+          "digest": "sha256:ddb1c05483630e01d084ea0022a4a615b7158f5fde6db6e554cb3f0da587b8aa"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.17",
+      "title": "SnowDown v0.2.17 · Chrome 商店安装与联动适配",
+      "publishedAt": "2026-10-31T11:41:21Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.17",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.17",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 309,
+          "digest": "sha256:23b31f85b7a77a7623964f129f35b5f8c5ef0920fed2fd4278ee61e27b37bcd8"
+        },
+        {
+          "name": "SnowDown_0.2.17_Windows_x64_portable.zip",
+          "size": 140299361,
+          "digest": "sha256:9504717ab1a311e64a10009015f79dc2fe0997f41a7744ce82a1051c99e632f6"
+        },
+        {
+          "name": "SnowDown_0.2.17_x64-setup.exe",
+          "size": 109150208,
+          "digest": "sha256:6430bc194e7fc7974a2487fe61425af52db16fbd36d8658d33ef11a2ba26f0ea"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.17.zip",
+          "size": 216541,
+          "digest": "sha256:14e2a2f1ad93c01367f98af95b70a2edaae6dd8fc88a4d14a05c9798ab0e8cb2"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 1221,
+          "digest": "sha256:e36d06bd21494a7fe4d1a4e82c1be5a5cf1a2f40307d876a1a35864270a9d2a0"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.16",
+      "title": "SnowDown v0.2.16 · 视频号解析与下载",
+      "publishedAt": "2026-10-30T14:13:39Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.16",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.16",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 309,
+          "digest": "sha256:365e736a0cd593c15f07528892049bfa9f79cfbda73782d72d47cb00168b66bf"
+        },
+        {
+          "name": "SnowDown_0.2.16_Windows_x64_portable.zip",
+          "size": 140299299,
+          "digest": "sha256:7e7b8221e77e89cf4c47bbc259f129d5313b11f9645482cc33bc6fb38841aa9a"
+        },
+        {
+          "name": "SnowDown_0.2.16_x64-setup.exe",
+          "size": 109151744,
+          "digest": "sha256:ccfa3b4c708cc4a76037b8acc2e9eb59c04b80485eb3659017514c116c65746a"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.17.zip",
+          "size": 216541,
+          "digest": "sha256:14e2a2f1ad93c01367f98af95b70a2edaae6dd8fc88a4d14a05c9798ab0e8cb2"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 1854,
+          "digest": "sha256:cd5ded5d57fb353b75455b53f333436484b050906efac3e49162be41b6c123e4"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.15",
+      "title": "SnowDown v0.2.15 · 网页资源分类与 ZIP 打包",
+      "publishedAt": "2026-10-30T10:21:06Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.15",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.15",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 309,
+          "digest": "sha256:f266458c1b1f05d6f19795f17bf0de18f24a24a8a6754a8c2f81e0b0f187f19c"
+        },
+        {
+          "name": "SnowDown_0.2.15_Windows_x64_portable.zip",
+          "size": 140236939,
+          "digest": "sha256:edfc36fe32c7e37feabe560225ec47827e1a9a71e9bdc10b9edf050bd9a4ff2f"
+        },
+        {
+          "name": "SnowDown_0.2.15_x64-setup.exe",
+          "size": 109116928,
+          "digest": "sha256:f76c7e209501e631e58069beef789591f6af1c3d735f9bb36c417d7d3b7209bd"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.15.zip",
+          "size": 219777,
+          "digest": "sha256:01832b3d4281074fa4a3d31eade82ef5121e262400e5e17c2dd4358069a674b0"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2123,
+          "digest": "sha256:7842551a21072e05e15afcc6aa9db8f135b49fdf651e8f250107ab4b2eaff5ac"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.17",
+      "title": "SnowDown 浏览器插件 v0.1.17 · 统一紧凑弹窗",
+      "publishedAt": "2026-10-30T11:20:06Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.17",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.17",
+      "downloadsRetained": true,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 104,
+          "digest": "sha256:9acc7eb12ee81e451907700857b1da71bb228d35b9651331527ccd27fadd93b9"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.17.zip",
+          "size": 216541,
+          "digest": "sha256:14e2a2f1ad93c01367f98af95b70a2edaae6dd8fc88a4d14a05c9798ab0e8cb2"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 506,
+          "digest": "sha256:95c21f0a798755854cbac93c86d699315588763d793abb792c69c5a697984ba1"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.16",
+      "title": "SnowDown 浏览器插件 v0.1.16 · 弹窗宽度紧急修复",
+      "publishedAt": "2026-10-30T10:48:20Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.16",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.16",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 104,
+          "digest": "sha256:d3ac808e2cf7631202a5085b49a5d0b66b51f83b17c58c8721215a90b80e8fb2"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.16.zip",
+          "size": 216132,
+          "digest": "sha256:f1ecdf247b7a03de6e2fea65e5170bb1cc7ebc8a657ac4c20f8f61daeaf12667"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 554,
+          "digest": "sha256:94e7e53a58c13e584344209288435259d7c2faba0139a7acbaba2b6b479af58e"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.15",
+      "title": "SnowDown 浏览器插件 v0.1.15 · 网页资源分类与 ZIP 打包",
+      "publishedAt": "2026-10-30T10:15:04Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.15",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.15",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 104,
+          "digest": "sha256:8aeeab8072b9aa21e60d9224e06e25bd6bb6564a8de827466037d1bb1adcc2da"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.15.zip",
+          "size": 219777,
+          "digest": "sha256:01832b3d4281074fa4a3d31eade82ef5121e262400e5e17c2dd4358069a674b0"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2123,
+          "digest": "sha256:7842551a21072e05e15afcc6aa9db8f135b49fdf651e8f250107ab4b2eaff5ac"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.14",
+      "title": "SnowDown v0.2.14 · YouTube 解析提速",
+      "publishedAt": "2026-10-27T01:20:39Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.14",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.14",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 309,
+          "digest": "sha256:7a326d99caf0196e2d3eb553f1d57fcf6d7b933e42492a3a608352fe117059b9"
+        },
+        {
+          "name": "SnowDown_0.2.14_Windows_x64_portable.zip",
+          "size": 140201979,
+          "digest": "sha256:3b13af70a6f988eb6fc89879fecf184d6b59c58a0ee21f34ac0f6a15da8ad3d7"
+        },
+        {
+          "name": "SnowDown_0.2.14_x64-setup.exe",
+          "size": 109088256,
+          "digest": "sha256:5c07601af57eb4dba399c346d0c8218faaa08f1f85d6e878caab9128b63522f4"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.14.zip",
+          "size": 212216,
+          "digest": "sha256:cb32bfb48b4368824f71a8da7ce9f799ce5f112e6520efe1d004d66d541fca11"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2105,
+          "digest": "sha256:f83ff2de1d7284a15f83cef9d0f7d27c74da1f0ea6e6e306a421ba812b8bd08e"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.14",
+      "title": "SnowDown 浏览器插件 v0.1.14 · YouTube 解析提速",
+      "publishedAt": "2026-10-27T01:11:50Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.14",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.14",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 104,
+          "digest": "sha256:d23ebc38737c89a25bd9cb01d5a98336946b9dbc5cd9c2e294964df20faf42ab"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.14.zip",
+          "size": 212216,
+          "digest": "sha256:cb32bfb48b4368824f71a8da7ce9f799ce5f112e6520efe1d004d66d541fca11"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2105,
+          "digest": "sha256:f83ff2de1d7284a15f83cef9d0f7d27c74da1f0ea6e6e306a421ba812b8bd08e"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.13",
+      "title": "SnowDown v0.2.13 · 全平台同步与插件性能优化",
+      "publishedAt": "2026-10-26T11:22:22Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.13",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.13",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 309,
+          "digest": "sha256:55e010d3a397285b2da5c791b4331e978989bb160b2820c30b670e9dc0a3de26"
+        },
+        {
+          "name": "SnowDown_0.2.13_Windows_x64_portable.zip",
+          "size": 140195831,
+          "digest": "sha256:a50160cc6e1f7a24f4031bf6020788f6370b323def07fa619ab1a8ece7657905"
+        },
+        {
+          "name": "SnowDown_0.2.13_x64-setup.exe",
+          "size": 109094400,
+          "digest": "sha256:208bcea8b377e3887f04b2983abd9ecbdc4b0d689df4e97d71ff615193dfe136"
+        },
+        {
+          "name": "SnowDown_0.2.13_youtube_Windows_x64_portable.zip",
+          "size": 140197495,
+          "digest": "sha256:1ceab06e86a4c0234c7629ab327e9d8ed6b9f2b183dfacaaf34431704f02ad76"
+        },
+        {
+          "name": "SnowDown_0.2.13_youtube_x64-setup.exe",
+          "size": 109098496,
+          "digest": "sha256:59e8832943341d36f326564137392921618766d4ca777821b41ff25b65224703"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.10.zip",
+          "size": 209278,
+          "digest": "sha256:c38e99659f7293bf590829c876e0ed14af87e22b1ea1f993f268a23bba3afa39"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2833,
+          "digest": "sha256:e3df2d4960ef2a543364163db0612adb76010dc3b952e39ee0d7f8acd3b1869b"
+        },
+        {
+          "name": "YOUTUBE_SHA256SUMS.txt",
+          "size": 325,
+          "digest": "sha256:76485eeb71531c4d63329b52854ec8daaa983296614a1b9bfe68c27b295c481e"
+        },
+        {
+          "name": "YOUTUBE_VERIFICATION.md",
+          "size": 2298,
+          "digest": "sha256:f736419992012d4712abd8bc95fe010a3f1c288f669fca19e6e3960ede90c3ad"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.12",
+      "title": "SnowDown v0.2.12 · 开机自启动",
+      "publishedAt": "2026-10-26T09:42:09Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.12",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.12",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 308,
+          "digest": "sha256:32e606a0b6337741485d4190f17364cfc44f7f39c423d059b94f749b2435473f"
+        },
+        {
+          "name": "SnowDown_0.2.12_Windows_x64_portable.zip",
+          "size": 140188167,
+          "digest": "sha256:0c852daff9243a7911e8407c9efc67fc9ce37dc3d1d2a3bc5bda2fef17690fb8"
+        },
+        {
+          "name": "SnowDown_0.2.12_x64-setup.exe",
+          "size": 109107200,
+          "digest": "sha256:119a5b7d5491c8662dd045a38799fcc007a2a5f43dd8b17f581c70663b270934"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.9.zip",
+          "size": 202510,
+          "digest": "sha256:e28e0099e1ca06384445776b69d296ee419c37ae8033fb720cce849979e88190"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2328,
+          "digest": "sha256:8c9838e06ac6351a1845195015e7a7dd8f4ef639eb96b540f68b593c25bf48f1"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.13",
+      "title": "SnowDown 浏览器插件 v0.1.13 · YouTube 视频与 Shorts 解析下载",
+      "publishedAt": "2026-10-26T16:53:38Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.13",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.13",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 104,
+          "digest": "sha256:6c346a522b742d0b29fb0685f21f33c3a5094134c8c0ff9b05f85b4fb6a4875a"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.13.zip",
+          "size": 212208,
+          "digest": "sha256:aed7396e18904b3078700eb728d3a6e63662e6ff326d4d30f9d1051a7fe480db"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2298,
+          "digest": "sha256:f736419992012d4712abd8bc95fe010a3f1c288f669fca19e6e3960ede90c3ad"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.12",
+      "title": "SnowDown 浏览器插件 v0.1.12 · 修复 YouTube 封面点击",
+      "publishedAt": "2026-10-26T15:10:35Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.12",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.12",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 104,
+          "digest": "sha256:197df41bb7762b38790e4057e9033bfd644542c69a412a7ede926d82690872f4"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.12.zip",
+          "size": 211688,
+          "digest": "sha256:76f7eaf3a6e0ae35ee827c12cfe292474ee74322b209b7d8b827f0881ee6c64b"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2127,
+          "digest": "sha256:1cd7efb6c686803eaa113e8282ed82542a65c16b2bc9badce9aaeb7807d2f02d"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.11",
+      "title": "SnowDown 浏览器插件 v0.1.11 · 修复缓存误失效",
+      "publishedAt": "2026-10-26T14:02:10Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.11",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.11",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 103,
+          "digest": "sha256:2ee22573cf75fe75972d0c561cc00b85ee275144501e318991c3814b0bd103b2"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.11.zip",
+          "size": 211361,
+          "digest": "sha256:e4f47452fbe38b82c680c0b73df3e63f93e30ee7751f5bc952a0ae853e4a1f61"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 1394,
+          "digest": "sha256:621cd43b64edc71a067c2fac0866abbd5a3e31fec78fad657ccd0d2a66b31ff0"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.10",
+      "title": "SnowDown 浏览器插件 v0.1.10 · 缓存与双线程解析",
+      "publishedAt": "2026-10-26T11:16:48Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.10",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.10",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 103,
+          "digest": "sha256:ef582d9facf24786070b97532ddf1c53f19f67ef9ee97a13c7250ea9e4e6cb59"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.10.zip",
+          "size": 209278,
+          "digest": "sha256:c38e99659f7293bf590829c876e0ed14af87e22b1ea1f993f268a23bba3afa39"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2833,
+          "digest": "sha256:e3df2d4960ef2a543364163db0612adb76010dc3b952e39ee0d7f8acd3b1869b"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.11",
+      "title": "SnowDown v0.2.11 · GitHub 插件更新检查",
+      "publishedAt": "2026-10-25T11:53:47Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.11",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.11",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 308,
+          "digest": "sha256:09d1bf50fe67b42301de321254674b103eafc0b3fed2e659611dd27e80c8e635"
+        },
+        {
+          "name": "SnowDown_0.2.11_Windows_x64_portable.zip",
+          "size": 140181810,
+          "digest": "sha256:2a88f61468d8bd99649959b0aa2271100b96b6d1a774a21a876192cdd3d16f00"
+        },
+        {
+          "name": "SnowDown_0.2.11_x64-setup.exe",
+          "size": 109085696,
+          "digest": "sha256:7bd19c543145691fcba862d230c496a09e74fef54a23cb58df323f3fdca24d98"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.9.zip",
+          "size": 202510,
+          "digest": "sha256:162694f8f07964e1ac962583fe399e4dd77d5e1d43b95e411138990c52a9b706"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2002,
+          "digest": "sha256:6f9d2043c225aab4ea1a45ebfac4f93cceddddb36a2369152479e03413dbb92f"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.10",
+      "title": "SnowDown v0.2.10 · 插件版本检测与视频入口调整",
+      "publishedAt": "2026-10-25T10:40:07Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.10",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.10",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 308,
+          "digest": "sha256:f5bdf5c3d4b7c7dcc39459761fff5e2c727d29361d00f0af02d919e273cc3aa3"
+        },
+        {
+          "name": "SnowDown_0.2.10_Windows_x64_portable.zip",
+          "size": 140155104,
+          "digest": "sha256:910a47f71183d2038ba0cba8b3db2f48cbd1d4e933a1ae74fa47dfb5bcba336f"
+        },
+        {
+          "name": "SnowDown_0.2.10_x64-setup.exe",
+          "size": 109040640,
+          "digest": "sha256:423df1ba5d95f5daf80c5c5ad4aac17b02411f12a10c1f2e130bbbaa4d611ae8"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.6.zip",
+          "size": 199401,
+          "digest": "sha256:66294deca06b08cdcc56a3bfeb3e8febdd7a32e36154098c81eb7a682de84872"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 3373,
+          "digest": "sha256:0f0d1a697b8eadd355359849c42c6e4896b531eda1c82f17ad1b53e65bb1e5fa"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.9",
+      "title": "SnowDown v0.2.9 · 预览定位与抖音卡片修复",
+      "publishedAt": "2026-10-25T08:47:35Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.9",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.9",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:6f58420ee37558aaf4b2eef1acd2aa6535391008c54c7dceeab8b7c795dc943b"
+        },
+        {
+          "name": "SnowDown_0.2.9_Windows_x64_portable.zip",
+          "size": 140155605,
+          "digest": "sha256:62608b6521c6c1d8a8e008d587273840e926759999826a3086926edc84597a77"
+        },
+        {
+          "name": "SnowDown_0.2.9_x64-setup.exe",
+          "size": 109056512,
+          "digest": "sha256:6de57ec182931d0b64be079093954deef4e10af262e06eb44867fbae71cc38bf"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.5.zip",
+          "size": 203043,
+          "digest": "sha256:c0e702e32a741cafc21456ca64b2ca5d9084a88152bca0ca598ebf42c23f18fd"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 3390,
+          "digest": "sha256:799002bd5f2cd54c3580b62a46cdc7e9538635222a71f182bb77f66d172fca33"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.8",
+      "title": "SnowDown v0.2.8 · 视频预览下载与多站点接入",
+      "publishedAt": "2026-10-25T07:23:15Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.8",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.8",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:194a2649120acf98bb9b8723b223150271a92323c8bfb4670e03415c79734ea7"
+        },
+        {
+          "name": "SnowDown_0.2.8_Windows_x64_portable.zip",
+          "size": 140152153,
+          "digest": "sha256:c8884c3eb2a4f6f219dd8e486c00af7169423a5205336c0dd6302ebfed2dae97"
+        },
+        {
+          "name": "SnowDown_0.2.8_x64-setup.exe",
+          "size": 109037056,
+          "digest": "sha256:b56a775751831845fc61a7ffc9333d2415b921304d2cb3f3507658d7f9739450"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.4.zip",
+          "size": 200579,
+          "digest": "sha256:a87c8645721d21460e7cbf25a365e457a5fbea2787d9b05d5c33d653b5dec8b8"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4205,
+          "digest": "sha256:095245a59b1ee2357065bd694a598d8ac4492037c01014718fd4417e8869198e"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.7",
+      "title": "SnowDown v0.2.7 · 安装更新紧急修复",
+      "publishedAt": "2026-10-25T05:42:28Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.7",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.7",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:b3ff60c8aa74dd98f9b80b6c1f8bccfeaaf0377b02a5e426af2325b4be77813e"
+        },
+        {
+          "name": "SnowDown_0.2.7_Windows_x64_portable.zip",
+          "size": 42930827,
+          "digest": "sha256:73f1b2c424e654fb072a1265d7a92cc0f616782065b08c9597ca1b1c49ecb7a9"
+        },
+        {
+          "name": "SnowDown_0.2.7_x64-setup.exe",
+          "size": 33367040,
+          "digest": "sha256:bb0f3f798e8d5145a35a7660dabb711b6a0652cd64746812862d24873df1fc75"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.3.zip",
+          "size": 188491,
+          "digest": "sha256:ababcd18d018109ff976015d163cafb12b2307286af785c9e48b09ef34e5d797"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 3573,
+          "digest": "sha256:b5251ea6a7ef4e85d4fb308a6734397d71f4e75f6d992923d348c8069589ce1a"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.6",
+      "title": "SnowDown v0.2.6 · 抖音精选页解析修复",
+      "publishedAt": "2026-10-25T05:14:45Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.6",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.6",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:7b0a03d2eceea8f7ede0ce8ef377de7b4e88e803d08ae1a1562ced459e38a197"
+        },
+        {
+          "name": "SnowDown_0.2.6_Windows_x64_portable.zip",
+          "size": 42928542,
+          "digest": "sha256:e361b71481f0b991a2fb328452103642b83ad8a0039ca991e702fd6149a386a9"
+        },
+        {
+          "name": "SnowDown_0.2.6_x64-setup.exe",
+          "size": 33362944,
+          "digest": "sha256:b0cd2cc6c8095e2733dd736f0233687afd39768f1216aaff8b0f51ab3da88826"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.3.zip",
+          "size": 188491,
+          "digest": "sha256:63083737a2db5c76fbbf0b4fb76ad61a8b26c9afb33f32b7da46c481e5132cb4"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4138,
+          "digest": "sha256:6f839393ec9c4d7af5179304c8d50ae18464eac2dfb433509c676eab296a7399"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.5",
+      "title": "SnowDown v0.2.5 · 任务删除、下载与覆盖安装改进",
+      "publishedAt": "2026-10-25T02:44:53Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.5",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.5",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:2e3a9decdb3f6c6f2702416bd95bce5430599ae29c9f52494d2762752eb164a0"
+        },
+        {
+          "name": "SnowDown_0.2.5_Windows_x64_portable.zip",
+          "size": 42923036,
+          "digest": "sha256:972a8919bf47bd9e6835a4610734c16009151487bab2ce609bf1cf89bd3722c6"
+        },
+        {
+          "name": "SnowDown_0.2.5_x64-setup.exe",
+          "size": 33386496,
+          "digest": "sha256:ee5adb9430b3f71a32977680e68aaa430fcac713c61b32b5c38f26517b4df11d"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.2.zip",
+          "size": 187348,
+          "digest": "sha256:81cf9811d8f9db926968cd6f676a41227a80e3ecd90d65727063cf4657767802"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4121,
+          "digest": "sha256:4a3dacc6df403d4564b5bee64310ee3843ab8cb34d03d8ad2681676b08f8549c"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.4",
+      "title": "SnowDown v0.2.4 · 解析提速与视频悬浮下载",
+      "publishedAt": "2026-10-25T02:08:46Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.4",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.4",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:372c190b2e4ad52902b17b838c8f9250685e65bff4639afb4ee97c554e455be0"
+        },
+        {
+          "name": "SnowDown_0.2.4_Windows_x64_portable.zip",
+          "size": 42763244,
+          "digest": "sha256:dd46c1dbd23cf0e4586b86eccca5cd4b8856860ae0c2ec3b930b5d99520ff993"
+        },
+        {
+          "name": "SnowDown_0.2.4_x64-setup.exe",
+          "size": 33256448,
+          "digest": "sha256:ef3c6d6d967f3e5bd13402d31d8229b1e19b13d3477193d8943ed32086cd994f"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.1.zip",
+          "size": 185709,
+          "digest": "sha256:c2114f947814133399ebce8a7762b5ad91a8b736de5a98080087284bec245500"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 5485,
+          "digest": "sha256:c59330e0d7a6b76a97c0fc692bfef95b3c157e86e58244f37d8e91ecf7004e93"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.3",
+      "title": "SnowDown v0.2.3 · 插件 ZIP 与图标安装引导",
+      "publishedAt": "2026-10-25T01:35:12Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.3",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.3",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:acede3e8cc77d64ecc972fe39b7c3df023438c7e8989c2fde17ac9b67e3a24af"
+        },
+        {
+          "name": "SnowDown_0.2.3_Windows_x64_portable.zip",
+          "size": 42750807,
+          "digest": "sha256:8dd5c0e2893a36672de3c82785211d7a26a6b6654f1f2d9f3279f633b3205de7"
+        },
+        {
+          "name": "SnowDown_0.2.3_x64-setup.exe",
+          "size": 33246720,
+          "digest": "sha256:c6a2ea0561c6654b9a585b3c313a60feff8060a0e0451e322e3c3f216f36fd3a"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.0.zip",
+          "size": 179852,
+          "digest": "sha256:971b8d69d628c895875c11c6e2ac4eaa41e3450cb33ce3079dc6d1ac0a25ce6c"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4611,
+          "digest": "sha256:4b2d89e3ba3ff12f1588f829a04fd26db407ce8f86a22b73537e80c270aaf94a"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.2",
+      "title": "SnowDown v0.2.2 · 简约模式连续变形动画",
+      "publishedAt": "2026-10-25T01:06:29Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.2",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.2",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:1d561086069d2f7b455dda3f934fddf2082cb1c5af77c4c6f3c649c5723903c1"
+        },
+        {
+          "name": "SnowDown_0.2.2_Windows_x64_portable.zip",
+          "size": 42735148,
+          "digest": "sha256:efcf233d2b75daae73f019686be7e8877a4c74c6b8f316f52d30c0705fafad00"
+        },
+        {
+          "name": "SnowDown_0.2.2_x64-setup.exe",
+          "size": 33217024,
+          "digest": "sha256:02a2b21647aad57171de225c2eaafc8a630f57dced79bd15bcbd619fa08aecea"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.0.zip",
+          "size": 179852,
+          "digest": "sha256:548ec800c771790887f77ae06bd36af93d33993fd7d03d624b165f3ff88f89f4"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 1524,
+          "digest": "sha256:d4445e01ee071a981b59a3e9f6a7cc3319b57c396ef027acd5a9f9912592330f"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.1",
+      "title": "SnowDown v0.2.1 · 小红书登录检查修复",
+      "publishedAt": "2026-10-25T00:19:46Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.1",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.1",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:13f0dbbfc227bde70350e9085bbd5375b497b22347acbe931371b835ff81e14f"
+        },
+        {
+          "name": "SnowDown_0.2.1_Windows_x64_portable.zip",
+          "size": 42732847,
+          "digest": "sha256:39afdafcfd68d7851b2ebaa2426b46044e790eb588786605f4166ec9288dd20d"
+        },
+        {
+          "name": "SnowDown_0.2.1_x64-setup.exe",
+          "size": 33220608,
+          "digest": "sha256:4542ece3f46d5020d0ae24d32c300ca5446dc3478bd40806c6ff65834a534d5f"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.0.zip",
+          "size": 179852,
+          "digest": "sha256:eedee47dc7df829dcd7294bacf3ab2cec78e3906cb5fa4254675e0f9af810b39"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4180,
+          "digest": "sha256:2cc9a6f929c0aabd4dec9d61403ee8c2edf0985a0e06467aa6520c10cdde4bc2"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.9",
+      "title": "SnowDown 浏览器插件 v0.1.9 · 统一左上角入口",
+      "publishedAt": "2026-10-25T11:30:10Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.9",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.9",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 102,
+          "digest": "sha256:967dff1a5ba161128ff99243884826b72d3722f3b01634b4a33c0e480a27601f"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.9.zip",
+          "size": 204164,
+          "digest": "sha256:24d19b4e07fad1b10861b644841cea364b337bc6ee4a808821879177395afae2"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 1128,
+          "digest": "sha256:c529bb567d99deeab6d62ddf311f8b5ef35adec354475d60e7fddbacb9478470"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.8",
+      "title": "SnowDown 浏览器插件 v0.1.8 · 侧栏对齐与YouTube读取",
+      "publishedAt": "2026-10-25T11:16:00Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.8",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.8",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 102,
+          "digest": "sha256:b13afd79ad66a2849a7104c83e7a51cb0d1e93789d16db7a245d9a8d1d63087a"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.8.zip",
+          "size": 204777,
+          "digest": "sha256:54732c44cdae75c692dd99c0132d64bc8d40a99d366f2332235a3ed131f4bfc5"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2645,
+          "digest": "sha256:81725e052363413d71f80bc9ef0e78ca55051650f499c882c2acb5af683a4a46"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.7",
+      "title": "SnowDown 浏览器插件 v0.1.7 · 图标加载与旧脚本清理",
+      "publishedAt": "2026-10-25T10:55:33Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.7",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.7",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 102,
+          "digest": "sha256:09de3ef73d9724eab3a5ccddea9e21bea1c856b1aee1c792cf869a0c236e76a0"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.7.zip",
+          "size": 203225,
+          "digest": "sha256:fd0f0e389fcb93398a7d78847adf0e151e4f7126e235bba7da5abb9769ee26a3"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2914,
+          "digest": "sha256:533b81df11d811d0735926f3818ba92fbd56699867aa752dce0f8469f4240de4"
+        }
+      ]
+    },
+    {
+      "tag": "extension-v0.1.6",
+      "title": "SnowDown 浏览器插件 v0.1.6 · 卡片原生定位",
+      "publishedAt": "2026-10-25T10:16:04Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/extension-v0.1.6",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/extension-v0.1.6",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 102,
+          "digest": "sha256:746b8ef41e9726d118d379856d991181ae52a5ca446dbe7b472734d6b207df66"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.6.zip",
+          "size": 205606,
+          "digest": "sha256:4532fe80654d085ddcb300fa6082996c6d50688c3150a0d097a0d13b42d532cd"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 1824,
+          "digest": "sha256:05d5fbc4960d1bf0700351932969a7c7b0b4c9a25f85ee972d3a392fb3672bdd"
+        }
+      ]
+    },
+    {
+      "tag": "v0.2.0",
+      "title": "SnowDown v0.2.0 · 浏览器插件与自动更新",
+      "publishedAt": "2026-10-24T18:37:32Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.2.0",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.2.0",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 306,
+          "digest": "sha256:98114b5917bec88f13451843ee53a76aa0d5ccbf329a5b5363c54cf1c8e0627a"
+        },
+        {
+          "name": "SnowDown_0.2.0_Windows_x64_portable.zip",
+          "size": 42726174,
+          "digest": "sha256:e34786bee207549b149042a244b297b58a8c5cfaffcfd86a2ecde2f5a923b8d4"
+        },
+        {
+          "name": "SnowDown_0.2.0_x64-setup.exe",
+          "size": 33216512,
+          "digest": "sha256:c3c88b275103717153afff1e959a55e0913c110acb6c5ea65dc7d5fab99fe1b6"
+        },
+        {
+          "name": "SnowDown_BrowserExtension_0.1.0.zip",
+          "size": 179852,
+          "digest": "sha256:8ef40e0482e3e2fe58f5a9a795c7598d7982d2550f40f18842dd092fd101b0d4"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 6610,
+          "digest": "sha256:4d5b62c5deb015e6a1a3c5eaea47f9d45195af4f60fe080ab9332525a022db1d"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.10",
+      "title": "SnowDown v0.1.10 · 断点续传与多连接下载",
+      "publishedAt": "2026-10-24T17:30:54Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.10",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.10",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 205,
+          "digest": "sha256:c5d0256415fcd7395a1e7745130b060440f8e10d1130aa2555d06a43647c37f8"
+        },
+        {
+          "name": "SnowDown_0.1.10_Windows_x64_portable.zip",
+          "size": 42396065,
+          "digest": "sha256:d9f7d4c93b465a1f363723bfdd94560f0f0abd1802f0d82f94141270b60e72dc"
+        },
+        {
+          "name": "SnowDown_0.1.10_x64-setup.exe",
+          "size": 32963584,
+          "digest": "sha256:a70fa76bd9318d2d533fe5e8765214effd71e988f316dad1561f1b4a2b9e336c"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4981,
+          "digest": "sha256:ace125075bbdd4ad91e2a8b66281a9156c5bfe2128495aa690aeed10b68d3ce8"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.9",
+      "title": "SnowDown v0.1.9 · 简约模式与后台下载修复",
+      "publishedAt": "2026-10-24T16:38:39Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.9",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.9",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:c1b609bc1a2c3718c9c9c14020399520be783a81f09185958319ff07858796c8"
+        },
+        {
+          "name": "SnowDown_0.1.9_Windows_x64_portable.zip",
+          "size": 42328813,
+          "digest": "sha256:2844fb93056172060edec577d0ec5e8d6bdaaa930c254862c887df48f94713c9"
+        },
+        {
+          "name": "SnowDown_0.1.9_x64-setup.exe",
+          "size": 32926208,
+          "digest": "sha256:deecb56f03e85e64eeab9c69ae6fcd93b1ae0204a78a3397e42bf34270c91c5e"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4671,
+          "digest": "sha256:75c516be7a09d584dc348cd2e7f76917abeece4c2bf35ecd30b2882607776ee9"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.8",
+      "title": "SnowDown v0.1.8 · 后台剪贴板与托盘菜单优化",
+      "publishedAt": "2026-10-24T15:44:39Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.8",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.8",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:ca4ad13ba4f55dd9684a811f0341d4681037192f3ed77aa38c45c2cf361d91b8"
+        },
+        {
+          "name": "SnowDown_0.1.8_Windows_x64_portable.zip",
+          "size": 42324286,
+          "digest": "sha256:56fa2e667d99e918d5b453cc69f04f5395d543116749e6c5d4ddba5d720a2598"
+        },
+        {
+          "name": "SnowDown_0.1.8_x64-setup.exe",
+          "size": 32910848,
+          "digest": "sha256:5068accfd615a254cf64e3323e0d01124f3dfa57bff281b97d61a2d2444b6338"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4464,
+          "digest": "sha256:ed53df94b14db0fbcb07af379c6591d17800ba0f286f8cde6dbc4bb7b64f4e56"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.7",
+      "title": "SnowDown v0.1.7 · 更新镜像自动测速与故障切换",
+      "publishedAt": "2026-10-24T15:12:19Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.7",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.7",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:b9f121c6de170493dba4afd2e60c79c2e7e4e98009a4e981eb444fbaa7f1915c"
+        },
+        {
+          "name": "SnowDown_0.1.7_Windows_x64_portable.zip",
+          "size": 42276977,
+          "digest": "sha256:fb2ee9a559095a9370357466c8fa871f602c667daf6ea3feb95fffb5b894ba80"
+        },
+        {
+          "name": "SnowDown_0.1.7_x64-setup.exe",
+          "size": 32877568,
+          "digest": "sha256:4bdf838fdb4d993f47a86a62a1571617589dd76d38bcdc92c1e717be5121ef8c"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4238,
+          "digest": "sha256:93b6243663a3024a0662100dc9ecf0b3e37f4b120adc11bc72de3c5320ca56d4"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.6",
+      "title": "SnowDown v0.1.6 · GitHub 新版本提醒与下载更新",
+      "publishedAt": "2026-10-24T14:31:34Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.6",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.6",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:e6970275acab706a5b391d83670f1f08b88bbbbef42c8ce4610542439ee66d2e"
+        },
+        {
+          "name": "SnowDown_0.1.6_Windows_x64_portable.zip",
+          "size": 42252543,
+          "digest": "sha256:050d2152e6270ea5a0794049d1a16b34a07631285936b8322f52673f45280bf2"
+        },
+        {
+          "name": "SnowDown_0.1.6_x64-setup.exe",
+          "size": 32868864,
+          "digest": "sha256:acc79114a1bb0852fdb93573ece700de1c818e2d6e8f9aee67e1a2b15758d91e"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4594,
+          "digest": "sha256:7704fc5970410028d2883066b498aafacf43ca214d9c36009e4ef7cbd5ab14c1"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.5",
+      "title": "SnowDown v0.1.5 · 多链接批量下载与统一设置",
+      "publishedAt": "2026-10-24T11:39:33Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.5",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.5",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:fbb8ab643191be3cb30e76039c27b5411cf0d46a97817c4eb9717f7b5342493c"
+        },
+        {
+          "name": "SnowDown_0.1.5_Windows_x64_portable.zip",
+          "size": 42190800,
+          "digest": "sha256:aac4049b65d83608905290eff6a10d93ad31cb32953654dda435457bd69febdc"
+        },
+        {
+          "name": "SnowDown_0.1.5_x64-setup.exe",
+          "size": 32826368,
+          "digest": "sha256:7f7643ec96bed84aa8633db6242cfb29f7a39290fda63d777d8197449c8059f2"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 3905,
+          "digest": "sha256:e4833eca680d868a1d2759bb775f842ea46d3a5a4fc42ce9833629b09c3ba3f1"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.4",
+      "title": "SnowDown v0.1.4 · 三平台官方二维码登录与自动换码",
+      "publishedAt": "2026-10-24T11:10:53Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.4",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.4",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:a2b85047d1d90ed707f85731bededcdd92f51997e4f4cd3b90cea9e8f39466ec"
+        },
+        {
+          "name": "SnowDown_0.1.4_Windows_x64_portable.zip",
+          "size": 42173993,
+          "digest": "sha256:490fbdcc9147eca2af903ae3edcb65f8c855b820f4b51896924642686b07d8c5"
+        },
+        {
+          "name": "SnowDown_0.1.4_x64-setup.exe",
+          "size": 32817152,
+          "digest": "sha256:d8fd629a183647af1118f5f78535ab0106026933b2bde44625e2fda447c96f57"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 3877,
+          "digest": "sha256:bbf4057a4f9f80ece07e8688ee6d8deb9d3d2b145314a226c7eeae9c2c752af5"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.3",
+      "title": "SnowDown v0.1.3 · 官方登录与链接解析分离",
+      "publishedAt": "2026-10-24T10:14:44Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.3",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.3",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:f685a6c5cfc831fdeea44bb83d298bd564ce4d6464f5b9e572f6b9123d40cf83"
+        },
+        {
+          "name": "SnowDown_0.1.3_Windows_x64_portable.zip",
+          "size": 42153706,
+          "digest": "sha256:46c655065300f02ed35c98b436674334c5363e7d193b13acf74e6f47769e928d"
+        },
+        {
+          "name": "SnowDown_0.1.3_x64-setup.exe",
+          "size": 32796672,
+          "digest": "sha256:470f951cdafb030089599635cd6e179862e3833290a44a9e984a616694607084"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 3040,
+          "digest": "sha256:a7507d69fa536b723234ba5b21a15e2231b82feeeb2b771bdc81bc0a25f66ad1"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.2",
+      "title": "SnowDown v0.1.2 · 多平台解析、剪贴板与统一界面",
+      "publishedAt": "2026-10-24T09:45:36Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.2",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.2",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:b30d14d40b561261dece8e49d8f127625bda62cf1295037e0428831182b924a0"
+        },
+        {
+          "name": "SnowDown_0.1.2_Windows_x64_portable.zip",
+          "size": 42150615,
+          "digest": "sha256:33a392299524a303711177556940ad6050a5314a591292e59a31d24095c9c259"
+        },
+        {
+          "name": "SnowDown_0.1.2_x64-setup.exe",
+          "size": 32792576,
+          "digest": "sha256:6f9577f085f8a1564fbcb7e2805848d87a126395ca9396c6fed5161a7314a788"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 4295,
+          "digest": "sha256:238b5d4c06d0803d7cdd90561f15cc940901c29d8f5e856d61df130a1747399a"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.1",
+      "title": "SnowDown v0.1.1 · 官方扫码登录与界面更新",
+      "publishedAt": "2026-10-24T06:09:30Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.1",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.1",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:fa3f218e367d28ddaa19fc714f4b29181498e43575e21f13c7956529b2472232"
+        },
+        {
+          "name": "SnowDown_0.1.1_Windows_x64_portable.zip",
+          "size": 41625187,
+          "digest": "sha256:28180b05a183a1af7f6d668cf8ba315acf8d9c05ed3ff05316d3827c96ff5531"
+        },
+        {
+          "name": "SnowDown_0.1.1_x64-setup.exe",
+          "size": 32424960,
+          "digest": "sha256:8cc0d102bbbb04405469bf72145df9fc83ed4ee3de4fe6c0ddfbd602dcd0b7e2"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 2887,
+          "digest": "sha256:eba6778ce65cef0117800b122a19e3866e24b24ba4f8ba50b832d6f068035756"
+        }
+      ]
+    },
+    {
+      "tag": "v0.1.0",
+      "title": "SnowDown v0.1.0 · Windows 首版",
+      "publishedAt": "2026-10-24T05:19:12Z",
+      "releaseUrl": "https://github.com/xiaogouyo/SnowDown/releases/tag/v0.1.0",
+      "sourceUrl": "https://github.com/xiaogouyo/snowdown/tree/v0.1.0",
+      "downloadsRetained": false,
+      "assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 203,
+          "digest": "sha256:06bbd6a2a99b25eecaa3b0b19bc169b9e765a505860b541e661bb891ac553fe0"
+        },
+        {
+          "name": "SnowDown_0.1.0_Windows_x64_portable.zip",
+          "size": 42775728,
+          "digest": "sha256:6786df19caf81308df8558f76f7c84e9468250f6f70cc67edacac6a9c71b82f7"
+        },
+        {
+          "name": "SnowDown_0.1.0_x64-setup.exe",
+          "size": 30597743,
+          "digest": "sha256:9bf06edede0b56874b75f641d175432a59c2ea75b54f9ce4eada2eda030b2705"
+        },
+        {
+          "name": "VERIFICATION.md",
+          "size": 1860,
+          "digest": "sha256:4743f21749acb0665e8396b96d4b0f652d4743ee8f8dfe4876c16d9d85122f80"
+        }
+      ]
+    }
+  ]
+}
